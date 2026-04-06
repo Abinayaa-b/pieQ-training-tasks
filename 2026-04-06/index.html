@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= PROFILE ================= -->
+<section class="card">
+    <h1>Abinaya B</h1>
+
+    <img src="abinaya_photo.jpg" alt="Profile Picture">
+
+    <p>
+        I am a BTech IT student passionate about backend development.
+        I have knowledge in Python and SQL and I am eager to learn more.
+    </p>
+
+    <h2>My Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>SQL</li>
+        <li>HTML & CSS</li>
+    </ul>
+
+    <button onclick="changeColor()">Change Background</button>
+</section>
+
+
+<!-- ================= TODO ================= -->
+<section class="card">
+    <h2>To-Do List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button id="addBtn">Add Item</button>
+
+    <ul id="taskList"></ul>
+</section>
+
+
+<!-- ================= FORM ================= -->
+<section class="card">
+    <h2>Contact Form</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter Name"><br><br>
+        <input type="email" id="email" placeholder="Enter Email"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="errorContainer"></div>
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
